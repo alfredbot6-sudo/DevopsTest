@@ -1,0 +1,6 @@
+{
+  "Name": "DevopsTest",
+  "ProjectType": "Process",
+  "Description": "Test for Azure Devops Pipelines",
+  "MainFile": "Main.xaml"
+}
